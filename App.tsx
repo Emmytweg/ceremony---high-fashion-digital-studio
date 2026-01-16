@@ -9,10 +9,11 @@ const App: React.FC = () => {
       {/* Navigation */}
       <header className="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-8 md:px-16 py-10 mix-blend-difference">
         <div className="flex items-center gap-2 group cursor-pointer">
-          <svg className="w-6 h-6 text-primary fill-current" viewBox="0 0 24 24">
+          {/* <svg className="w-6 h-6 text-primary fill-current" viewBox="0 0 24 24">
             <path d="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"/>
-          </svg>
-          <span className="font-display text-sm tracking-widest-xl uppercase text-stone opacity-80 group-hover:opacity-100 transition-opacity">Ceremony</span>
+          </svg> */}
+          {/* <span className="font-display text-sm tracking-widest-xl uppercase text-stone opacity-80 group-hover:opacity-100 transition-opacity">Ceremony</span> */}
+          <img src="/logo.svg" alt="Ceremony Logo" className="w-24 h-auto"/>
         </div>
         <nav className="flex items-center gap-12 text-[10px] tracking-widest-xl uppercase opacity-60 hover:opacity-100 transition-opacity">
           <a href="#rituals" className="hover:text-primary transition-colors hidden md:block">Rituals</a>
